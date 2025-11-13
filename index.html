@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI Generated Site</title>
+<style>
+:root{--bg:#0a0c10;--fg:#e6eefc;--pri:#7c4dff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', 'Noto Sans', Arial, 'Apple Color Emoji','Segoe UI Emoji'}a{color:var(--pri)}.container{max-width:1100px;margin:0 auto;padding:2rem}header,footer{padding:2rem 0}.hero{padding:4rem 0;background:radial-gradient(60% 60% at 50% 40%, rgba(124,77,255,.15), transparent)}section{padding:3rem 0;border-top:1px solid #1a1f2b}h1,h2,h3{line-height:1.2}button{background:var(--pri);color:white;border:none;padding:.75rem 1rem;border-radius:.5rem}img{max-width:100%;height:auto;border-radius:.5rem}code,pre{background:#0f1320;border:1px solid #1a1f2b;border-radius:.5rem;padding:.25rem .5rem}pre{padding:1rem;overflow:auto}
+</style>
+</head>
+<body>
+<main class="container"><!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitFlow - Your Ultimate Fitness Companion</title>
+    <meta name="description" content="Reach your fitness goals with FitFlow. Personalized workouts, nutrition tracking, and expert coaching.">
+    <meta name="keywords" content="fitness app, workout, nutrition, health, exercise, personal trainer, gym, motivation">
+    <meta name="author" content="FitFlow Team">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.fitflowapp.com/">
+    <meta property="og:title" content="FitFlow - Your Ultimate Fitness Companion">
+    <meta property="og:description" content="Reach your fitness goals with FitFlow. Personalized workouts, nutrition tracking, and expert coaching.">
+    <meta property="og:image" content="https://www.fitflowapp.com/og-image.jpg"> <!-- Replace with actual image URL -->
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.fitflowapp.com/">
+    <meta property="twitter:title" content="FitFlow - Your Ultimate Fitness Companion">
+    <meta property="twitter:description" content="Reach your fitness goals with FitFlow. Personalized workouts, nutrition tracking, and expert coaching.">
+    <meta property="twitter:image" content="https://www.fitflowapp.com/twitter-image.jpg"> <!-- Replace with actual image URL -->
+
+    <style>
+        :root {
+            --primary-color: #FF5722; /* Energetic Orange */
+            --secondary-color: #00BCD4; /* Vibrant Cyan */
+            --accent-color: #4CAF50; /* Fresh Green */
+            --dark-bg: #212121; /* Dark Gray */
+            --light-bg: #f9f9f9;
+            --text-color: #333;
+            --light-text-color: #f0f0f0;
+            --border-color: #ddd;
+        }
+
+        @font-face {
+            font-family: 'Poppins';
+            src: url('https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8pHGIzEZIDUDXFF.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Poppins';
+            src: url('https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8pHGIzEZIDUDXFF.woff2') format('woff2');
+            font-weight: 600;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Poppins';
+            src: url('https://fonts.gstatic.com/s/poppins/v15/pxiByp8kv8pHGIzEZIDUDXFF.woff2') format('woff2');
+            font-weight: 700;
+            font-style: normal;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--dark-bg);
+            color: var(--light-text-color);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .nav-toggle {
+            display: none;
+            cursor: pointer;
+            font-size: 1.8rem;
+            color: var(--light-text-color);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul a {
+            color: var(--light-text-color);
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav ul a:hover {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        /* Hero Section */
+        #hero {
+            background-color: var(--dark-bg);
+            color: var(--light-text-color);
+            text-align: center;
+            padding: 4rem 1rem;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48ZGVmcz48cGF0dGVybiBpZD0icGF0dGVybiIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBwYXR0ZXJuVHJhbnNmb3JtPSJzY2FsZSgzKSI+PHJlY3Qgd2lkdGg9IjEiIGhlaWdodD0iMSIgZmlsbD0id2hpdGUiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InJnYmEoMCwyMDUsMjUwLCAwLjIpIi8+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNwYXR0ZXJuKSIgb3BhY2l0eT0iMC4xIi8+PC9zdmc+'); /* Subtle geometric pattern */
+            background-size: cover;
+            background-position: center;
+        }
+
+        #hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+            line-height: 1.2;
+        }
+
+        #hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            color: var(--light-text-color);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            padding: 1rem 2rem;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background-color: #E64A19;
+            transform: translateY(-3px);
+            text-decoration: none;
+        }
+
+        .btn-secondary {
+            background-color: var(--secondary-color);
+            margin-left: 1rem;
+        }
+
+        .btn-secondary:hover {
+            background-color: #0097A7;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+
+        section:nth-of-type(even) {
+            background-color: var(--f9f9f9);
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--dark-bg);
+            position: relative;
+            display: inline-block;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background-color: var(--primary-color);
+            border-radius: 2px;
+        }
+
+        /* Features */
+        #features {
+            background-color: var(--light-bg);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-item {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: left;
+            transition: transform 0.3s ease;
+            border-left: 5px solid var(--primary-color);
+        }
+
+        .feature-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .feature-item h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .feature-item p {
+            color: var(--text-color);
+        }
+
+        .feature-item .icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+            line-height: 1; /* Ensure icon doesn't add extra line height */
+        }
+
+        /* Testimonials */
+        #testimonials {
+            background-color: var(--dark-bg);
+            color: var(--light-text-color);
+        }
+
+        #testimonials h2 {
+            color: var(--light-text-color);
+        }
+
+        #testimonials h2::after {
+            background-color: var(--secondary-color);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .testimonial-item {
+            background-color: #333;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            text-align: center;
+            position: relative;
+        }
+
+        .testimonial-item blockquote {
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .testimonial-item .author {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .testimonial-item .stars {
+            color: gold;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Contact Form */
+        #contact {
+            background-color: var(--light-bg);
+        }
+
+        #contact h2 {
+            color: var(--dark-bg);
+        }
+
+        #contact h2::after {
+            background-color: var(--accent-color);
+        }
+
+        .contact-form {
+            background-color: #fff;
+            padding: 3rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            max-width: 600px;
+            margin: 3rem auto 0 auto;
+            text-align: left;
+        }
+
+        .contact-form label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-color);
+        }
+
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form textarea {
+            width: 100%;
+            padding: 0.8rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border-color);
+            border-radius: 5px;
+            font-size: 1rem;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .contact-form input[type="submit"] {
+            width: auto;
+            display: block;
+            margin-left: auto;
+            background-color: var(--accent-color);
+            color: var(--light-text-color);
+            padding: 1rem 2.5rem;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .contact-form input[type="submit"]:hover {
+            background-color: #388E3C;
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-bg);
+            color: var(--light-text-color);
+            padding: 2rem 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        footer .social-links a {
+            color: var(--light-text-color);
+            margin: 0 0.8rem;
+            font-size: 1.5rem;
+            transition: color 0.3s ease;
+        }
+
+        footer .social-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* FontAwesome Icons (basic inline SVG fallback if no internet) */
+        .icon-svg {
+            display: inline-block;
+            width: 1em;
+            height: 1em;
+            vertical-align: -0.125em;
+            fill: currentColor;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-toggle {
+                display: block;
+            }
+
+            nav {
+                width: 100%;
+                order: 1; /* Puts nav below logo on small screens */
+                display: none; /* Hidden by default */
+            }
+
+            nav.active {
+                display: block;
+            }
+
+            nav ul {
+                flex-direction: column;
+                margin-top: 1rem;
+                background-color: var(--dark-bg);
+            }
+
+            nav ul li {
+                margin: 0;
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+
+            nav ul li:last-child {
+                border-bottom: none;
+            }
+
+            nav ul a {
+                display: block;
+                padding: 1rem 1rem;
+            }
+
+            #hero h1 {
+                font-size: 2.5rem;
+            }
+
+            #hero p {
+                font-size: 1rem;
+            }
+
+            .btn {
+                padding: 0.8rem 1.5rem;
+                font-size: 0.9rem;
+                margin-top: 1rem;
+            }
+
+            .btn-secondary {
+                margin-left: 0;
+                margin-top: 1rem;
+            }
+
+            .features-grid, .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .contact-form {
+                padding: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo {
+                font-size: 1.5rem;
+            }
+
+            #hero h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 3rem 1rem;
+            }
+            .feature-item {
+                border-left: none;
+                border-top: 5px solid var(--primary-color);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">FitFlow</h1>
+            <button class="nav-toggle" aria-label="toggle navigation">
+                &#9776; <!-- Hamburger icon -->
+            </button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <h1>Unlock Your Full Potential with FitFlow</h1>
+                <p>Personalized workouts, nutrition tracking, and expert guidance to help you crush your fitness goals and live your healthiest life.</p>
+                <a href="#" class="btn">Download on App Store</a>
+                <a href="#" class="btn btn-secondary">Get it on Google Play</a>
+            </div>
+        </section>
+
+        <section id="features">
+            <div class="container">
+                <h2>Why Choose FitFlow?</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <span class="icon">
+                            <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Pro 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d="M64 64V352h64V64H64zm128 0V448h64V64h-64zm128 0V256h64V64h-64zm128 0V448h64V64h-64zM0 480H576c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32z"/></svg>
+                        </span>
+                        <h3>Personalized Workout Plans</h3>
+                        <p>Tailored routines based on your fitness level, goals, and available equipment. From beginner to advanced, FitFlow adapts to you.</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="icon">
+                            <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Pro 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L256 448 136 330.7c-25.1-34.4-40-76.8-40-122.7C96 93.1 189.1 0 304 0S512 93.1 512 208zM256 96a112 112 0 1 0 0 224 112 112 0 1 0 0-224z"/></svg>
+                        </span>
+                        <h3>Advanced Nutrition Tracker</h3>
+                        <p>Log your meals, track macros, and get insights into your dietary habits. Achieve your ideal body composition with ease.</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="icon">
+                            <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Pro 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d="M392.8 1.6c-11.4-4.8-24.1-4.8-35.5 0L109.4 104.9C45.6 132.8 0 197.8 0 271.9V448c0 35.3 28.7 64 64 64H288c35.3 0 64-28.7 64-64V336H576L618.3 219.7c15.3-43.1 9.7-90.7-15.3-130.3L392.8 1.6zM280 432c-13.3 0-24 10.7-24 24s10.7 24 24 24h128c13.3 0-24-10.7-24-24s10.7-24 24-24h-128zM576 288H320V96h176L576 288z"/></svg>
+                        </span>
+                        <h3>Progress Tracking & Analytics</h3>
+                        <p>Monitor your progress with detailed charts and stats. Celebrate every milestone and stay motivated on your journey.</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="icon">
+                            <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Pro 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --><path d="M480 32c0-12.9-7.8-24.6-19.5-29.6s-25.7-2.2-34.9 6.2L288 141.2V464c0 26.5-21.5 48-48 48s-48-21.5-48-48V141.2L68.5 8.6c-9.2-8.4-21.9-10.2-34.9-6.</main>
+</body>
+</html>
